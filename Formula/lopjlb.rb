@@ -11,10 +11,10 @@
 class Lopjlb < Formula
   desc "LOPJLB quantitative equity research CLI (REST over www.lopjlb.com/bff/api)"
   homepage "https://www.lopjlb.com/developers"
-  url "https://files.pythonhosted.org/packages/9a/6d/4eda6020be33efb59c814f12bc598657d87bfa84b96c36b4d74aa04b1073/lopjlb-0.1.8.tar.gz"
-  sha256 "685b8ab97b593ff77435b10a18d3085b6d1a9d43d7d5e278a5313ce85cac1e40"
+  url "https://files.pythonhosted.org/packages/7b/3b/031005fb10f129e7d1c3e91930349d3c917cfde178b06fef458cc947b8d4/lopjlb-0.1.9.tar.gz"
+  sha256 "90d7b439e1b17d7418141f7fb480e5a321bb4a0cb4d73f0205873445d76b874e"
   license "LicenseRef-LOPJLB-Proprietary"
-  version "0.1.8"
+  version "0.1.9"
 
   depends_on "python@3.12"
 
